@@ -32,7 +32,7 @@
 
 <header class="site-header">
   <div class="nav-inner">
-    <a href="index.html" class="brand">
+    <a href="index.html" class="brand" aria-label="ADLEA home">
       <span class="brand-mark" aria-hidden="true">
         <img src="assets/adlea-logo.png?v=5" alt="" />
       </span>
@@ -40,38 +40,59 @@
     </a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:22px;height:22px;"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
     <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
       <li class="has-dropdown">
-        <a href="solutions/index.html">Solutions <span class="caret">&#9662;</span></a>
+        <button type="button" class="nav-top active" aria-expanded="false">About <span class="caret" aria-hidden="true">&#9662;</span></button>
         <ul class="dropdown">
-          <li class="dropdown-group-label">Core Programs</li>
-          <li><a href="solutions/online-resource-platform.html">Online Resource Platform</a></li>
-          <li><a href="solutions/professional-development.html">Professional Growth</a></li>
-          <li><a href="solutions/curriculum-design-innovation.html">Curriculum Design and Innovation</a></li>
-          <li><a href="solutions/assessment-development.html">Assessment Development</a></li>
-          <li><a href="solutions/translation-interpreting.html">Translation and Interpreting</a></li>
-          <li><a href="solutions/advocacy-consulting.html">Advocacy and Consulting</a></li>
-          <li class="dropdown-group-label">Expanding Access</li>
-          <li><a href="solutions/virtual-adli-programs.html">Virtual ADLI Programs</a></li>
-        <li><a href="solutions/parent-education.html">Parent Education</a></li>
-        <li><a href="solutions/professional-exchange.html">Professional Exchange</a></li>
-        <li><a href="solutions/teacher-pathway.html">Teacher Pathway</a></li>
-        <li><a href="solutions/publications-certifications.html">Publications and Certifications</a></li>
-        <li><a href="solutions/conferences-wellness-retreats.html">ADLEA Confluence</a></li>
+          <li><a href="about.html">Mission and Vision</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="partnerships.html">Partners</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </li>
-      <li><a href="team.html" class="active">Team</a></li>
-      <li><a href="partnerships.html">Partnerships</a></li>
-      <li><a href="membership.html">Membership</a></li>
-      <li><a href="contact.html">Contact</a></li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-top" aria-expanded="false">For Schools <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="solutions/advocacy-consulting.html">Advocacy and Consulting</a></li>
+          <li><a href="solutions/curriculum-design-innovation.html">Curriculum Design</a></li>
+          <li><a href="solutions/assessment-development.html">Assessment Development</a></li>
+          <li><a href="solutions/parent-education.html">Parent Education</a></li>
+          <li><a href="solutions/translation-interpreting.html">Translation and Interpreting</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-top" aria-expanded="false">For Educators <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="solutions/professional-development.html">Professional Growth</a></li>
+          <li><a href="solutions/teacher-pathway.html">Teacher Pathway</a></li>
+          <li><a href="solutions/professional-exchange.html">Professional Exchange</a></li>
+          <li><a href="solutions/publications-certifications.html">Publications and Certifications</a></li>
+          <li><a href="solutions/youtube-channel.html">ADLEA YouTube Channel</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-top" aria-expanded="false">LEHZU <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="solutions/online-resource-platform.html">LEHZU<span class="nav-note">Marketplace</span></a></li>
+          <li><a href="solutions/virtual-adli-programs.html">LEHZU Academy<span class="nav-note">Virtual ADLI</span></a></li>
+          <li><a href="solutions/lehzu-master.html">LEHZU Master<span class="nav-note">Assessment Platform</span></a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-top" aria-expanded="false">Events <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="solutions/conferences-wellness-retreats.html">Annual Confluence</a></li>
+          <li><a href="solutions/workshops-webinars.html">Workshops and Webinars</a></li>
+        </ul>
+      </li>
+      <li class="nav-cta"><a href="membership.html" class="nav-btn nav-btn-member">Membership</a></li>
+      <li class="nav-cta"><a href="donate.html" class="nav-btn nav-btn-donate">Donate</a></li>
     </ul>
   </div>
 </header>
 
 <main>
 
-  <section class="page-hero">
+  <section class="page-hero page-top page-top-plain">
     <div class="wrap">
       <h1>Our Team</h1>
       <p>A balance of specialized expertise and collaborative decision-making, leading ADLEA's work around the world.</p>
@@ -168,7 +189,7 @@
         <span class="eyebrow" style="text-align:center;">Specialist Teams</span>
         <h2>Focused Program Support Roles</h2>
       </div>
-      <div class="team-grid team-grid-advisory team-grid-specialist-teams">
+      <div class="team-grid team-grid-advisory team-grid-board">
         <div class="team-card">
           <div class="team-photo"><img src="assets/barbara-ter-papyan.jpg" alt="Barbara Ter-Papyan"></div>
           <h3>Barbara Ter-Papyan</h3>
@@ -369,7 +390,7 @@
         <h2>Nonprofit Public Benefit Corporation</h2>
         <p class="vote-key"><svg class="vote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.4 3 7.8 7 9.5 4-1.7 7-5.1 7-9.5V6Z"/><path d="m9 12 2 2 4-4.5"/></svg> Voting member of the Board of Directors</p>
       </div>
-      <div class="team-grid team-grid-advisory team-grid-specialists team-grid-leads team-grid-leads-3">
+      <div class="team-grid team-grid-advisory team-grid-leads team-grid-board">
         <div class="team-card">
           <div class="team-photo"><img src="assets/armine-movsisyan.jpg" alt="Dr. Armine Movsisyan, Board Chair"></div>
           <h3>Dr. Armine Movsisyan</h3>
@@ -388,22 +409,12 @@
           <p class="role role-voting">Director <svg class="vote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.4 3 7.8 7 9.5 4-1.7 7-5.1 7-9.5V6Z"/><path d="m9 12 2 2 4-4.5"/></svg><span class="sr-only"> (voting member of the Board of Directors)</span></p>
           <a class="more" href="adlea-board-bios.html#ani-gemalmazyan">Learn more &#8594;</a>
         </div>
-      </div>
-      <div class="team-grid team-grid-advisory team-grid-specialists team-grid-leads team-grid-leads-3">
         <div class="team-card">
           <div class="team-photo"><img src="assets/vanda-ayrapetyan.jpg?v=6" alt="Vanda Ayrapetyan, Director"></div>
           <h3>Vanda Ayrapetyan</h3>
           <p class="role role-voting">Director <svg class="vote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.4 3 7.8 7 9.5 4-1.7 7-5.1 7-9.5V6Z"/><path d="m9 12 2 2 4-4.5"/></svg><span class="sr-only"> (voting member of the Board of Directors)</span></p>
           <a class="more" href="adlea-board-bios.html#vanda-ayrapetyan">Learn more &#8594;</a>
         </div>
-        <!-- On hold: Ani Gazaryan (Director). To restore, replace the placeholder card below with this one.
-        <div class="team-card">
-          <div class="team-photo"><img src="assets/ani-gazaryan.jpg?v=5" alt="Ani Gazaryan, Director"></div>
-          <h3>Ani Gazaryan</h3>
-          <p class="role role-voting">Director <svg class="vote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.4 3 7.8 7 9.5 4-1.7 7-5.1 7-9.5V6Z"/><path d="m9 12 2 2 4-4.5"/></svg><span class="sr-only"> (voting member of the Board of Directors)</span></p>
-          <a class="more" href="adlea-board-bios.html#ani-gazaryan">Learn more &#8594;</a>
-        </div>
-        -->
         <div class="team-card">
           <div class="team-photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></div>
           <h3>Name Placeholder</h3>
@@ -414,8 +425,6 @@
           <h3>Name Placeholder</h3>
           <p class="role role-voting">Director <svg class="vote-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.4 3 7.8 7 9.5 4-1.7 7-5.1 7-9.5V6Z"/><path d="m9 12 2 2 4-4.5"/></svg><span class="sr-only"> (voting member of the Board of Directors)</span></p>
         </div>
-      </div>
-      <div class="team-grid team-grid-advisory team-grid-leads team-grid-leads-4">
         <div class="team-card">
           <div class="team-photo"><img src="assets/alina-vehuni.jpg" alt="Dr. Alina Vehuni, President"></div>
           <h3>Dr. Alina Vehuni</h3>
@@ -450,7 +459,7 @@
         <span class="eyebrow" style="text-align:center;">ADLEA&rsquo;s Organizational Structure</span>
         <h2>A Teal Organization</h2>
         <p class="lede teal-lede">ADLEA Inc. is a Teal organization. We see ourselves as a living ecosystem rather than a top-down hierarchy, where trust replaces control and each person leads from where they stand. That is why our leaders are called Guides.</p>
-        <a class="btn teal-more" href="adlea-teal-organization.html">Learn More About Teal Organizations &#8594;</a>
+        <a class="btn btn-gold" href="adlea-teal-organization.html">Learn More About Teal Organizations</a>
       </div>
       <div class="teal-grid">
         <div class="teal-card">
@@ -473,10 +482,13 @@
   </section>
 
   <section class="tight bg-sky-tint">
-    <div class="cta-band">
-      <h2>Want to Join the Team?</h2>
+    <div class="wrap team-join">
+      <img src="assets/team-together.jpg" alt="Members of the ADLEA team standing together and smiling" width="1560" height="1500">
+      <div>
+        <h2>Want to Join the Team?</h2>
       <p class="cta-team-line">We're growing our Lead Guides, Specialist Teams, and Advisory Committee as ADLEA scales.</p>
       <a href="contact.html" class="btn btn-gold">Get in Touch</a>
+      </div>
     </div>
   </section>
 
@@ -497,11 +509,13 @@
       <div>
         <h4>Site</h4>
         <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="solutions/index.html">Solutions</a></li>
-          <li><a href="team.html">Team</a></li>
-          <li><a href="partnerships.html">Partnerships</a></li>
+          <li><a href="about.html">Mission and Vision</a></li>
+          <li><button type="button" class="footer-menu">For Schools</button></li>
+          <li><button type="button" class="footer-menu">For Educators</button></li>
+          <li><button type="button" class="footer-menu">LEHZU</button></li>
+          <li><button type="button" class="footer-menu">Events</button></li>
           <li><a href="membership.html">Membership</a></li>
+          <li><a href="donate.html">Donate</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
@@ -510,6 +524,8 @@
         <ul>
           <li><a href="mailto:info@adlea.org">info@adlea.org</a></li>
           <li><a href="https://www.linkedin.com/company/adlea-inc/">LinkedIn</a></li>
+          <li><a href="https://www.facebook.com/adleaglobal">Facebook</a></li>
+          <li><a href="https://www.instagram.com/adleaglobal/">Instagram</a></li>
         </ul>
       </div>
     </div>
@@ -517,7 +533,7 @@
       <p><strong>ADLEA is a nonpartisan organization.</strong> We do not represent, endorse, or advance the political agenda of any party, government, or institution. Our work is rooted in something older and more enduring: the wisdom, depth, and continuity carried by Armenian culture and language across generations. We bring that inheritance into conversation with modern pedagogy, neuroscience, and human-centered education to prepare a generation of learners ready for the world ahead. This is the whole of our mandate: nothing more, nothing less.</p>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 ADLEA Inc. All rights reserved.</span>
+      <span>&copy; 2027 ADLEA Inc. All rights reserved.</span>
       <span class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a><a href="data-handling.html">Data Handling</a></span>
       <span>Bridging Languages. Connecting Hearts. Empowering Youth.</span>
     </div>
