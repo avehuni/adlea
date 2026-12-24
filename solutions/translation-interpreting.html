@@ -101,7 +101,7 @@
 
 <header class="site-header">
   <div class="nav-inner">
-    <a href="../index.html" class="brand">
+    <a href="../index.html" class="brand" aria-label="ADLEA home">
       <span class="brand-mark" aria-hidden="true">
         <img src="../assets/adlea-logo.png?v=5" alt="" />
       </span>
@@ -109,31 +109,52 @@
     </a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:22px;height:22px;"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
     <ul class="nav-links">
-      <li><a href="../index.html">Home</a></li>
-      <li><a href="../about.html">About</a></li>
       <li class="has-dropdown">
-        <a href="index.html" class="active">Solutions <span class="caret">&#9662;</span></a>
+        <button type="button" class="nav-top" aria-expanded="false">About <span class="caret" aria-hidden="true">&#9662;</span></button>
         <ul class="dropdown">
-        <li class="dropdown-group-label">Core Programs</li>
-        <li><a href="online-resource-platform.html">Online Resource Platform</a></li>
-        <li><a href="professional-development.html">Professional Growth</a></li>
-        <li><a href="curriculum-design-innovation.html">Curriculum Design and Innovation</a></li>
-        <li><a href="assessment-development.html">Assessment Development</a></li>
-        <li><a href="translation-interpreting.html" class="active">Translation and Interpreting</a></li>
-        <li><a href="advocacy-consulting.html">Advocacy and Consulting</a></li>
-        <li class="dropdown-group-label">Expanding Access</li>
-        <li><a href="virtual-adli-programs.html">Virtual ADLI Programs</a></li>
-        <li><a href="parent-education.html">Parent Education</a></li>
-        <li><a href="professional-exchange.html">Professional Exchange</a></li>
-        <li><a href="teacher-pathway.html">Teacher Pathway</a></li>
-        <li><a href="publications-certifications.html">Publications and Certifications</a></li>
-        <li><a href="conferences-wellness-retreats.html">ADLEA Confluence</a></li>
+          <li><a href="../about.html">Mission and Vision</a></li>
+          <li><a href="../team.html">Team</a></li>
+          <li><a href="../partnerships.html">Partners</a></li>
+          <li><a href="../contact.html">Contact</a></li>
         </ul>
       </li>
-      <li><a href="../team.html">Team</a></li>
-      <li><a href="../partnerships.html">Partnerships</a></li>
-      <li><a href="../membership.html">Membership</a></li>
-      <li><a href="../contact.html">Contact</a></li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-top active" aria-expanded="false">For Schools <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="../solutions/advocacy-consulting.html">Advocacy and Consulting</a></li>
+          <li><a href="../solutions/curriculum-design-innovation.html">Curriculum Design</a></li>
+          <li><a href="../solutions/assessment-development.html">Assessment Development</a></li>
+          <li><a href="../solutions/parent-education.html">Parent Education</a></li>
+          <li><a href="../solutions/translation-interpreting.html">Translation and Interpreting</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-top" aria-expanded="false">For Educators <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="../solutions/professional-development.html">Professional Growth</a></li>
+          <li><a href="../solutions/teacher-pathway.html">Teacher Pathway</a></li>
+          <li><a href="../solutions/professional-exchange.html">Professional Exchange</a></li>
+          <li><a href="../solutions/publications-certifications.html">Publications and Certifications</a></li>
+          <li><a href="../solutions/youtube-channel.html">ADLEA YouTube Channel</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-top" aria-expanded="false">LEHZU <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="../solutions/online-resource-platform.html">LEHZU<span class="nav-note">Marketplace</span></a></li>
+          <li><a href="../solutions/virtual-adli-programs.html">LEHZU Academy<span class="nav-note">Virtual ADLI</span></a></li>
+          <li><a href="../solutions/lehzu-master.html">LEHZU Master<span class="nav-note">Assessment Platform</span></a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-top" aria-expanded="false">Events <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="../solutions/conferences-wellness-retreats.html">Annual Confluence</a></li>
+          <li><a href="workshops-webinars.html">Workshops and Webinars</a></li>
+        </ul>
+      </li>
+      <li class="nav-cta"><a href="../membership.html" class="nav-btn nav-btn-member">Membership</a></li>
+      <li class="nav-cta"><a href="../donate.html" class="nav-btn nav-btn-donate">Donate</a></li>
     </ul>
   </div>
 </header>
@@ -141,9 +162,9 @@
 <main>
 
   <!-- HERO -->
-  <section class="page-hero">
+  <section class="page-hero page-top page-top-plain">
     <div class="wrap">
-      <span style="color:var(--navy); font-family:var(--font-display); font-size:0.85rem; letter-spacing:0.08em; text-transform:uppercase; font-weight:700;">Core Programs</span>
+      <span class="hero-kicker">For Schools</span>
       <h1>Translation and Interpreting</h1>
       <p style="max-width:760px;">Expert translation and interpreting services built for the specific language and content demands of Armenian Dual Language Immersion, because educational meaning cannot afford to be lost in translation.</p>
     </div>
@@ -221,11 +242,13 @@
       <div>
         <h4>Site</h4>
         <ul>
-          <li><a href="../about.html">About</a></li>
-          <li><a href="index.html">Solutions</a></li>
-          <li><a href="../team.html">Team</a></li>
-          <li><a href="../partnerships.html">Partnerships</a></li>
+          <li><a href="../about.html">Mission and Vision</a></li>
+          <li><button type="button" class="footer-menu">For Schools</button></li>
+          <li><button type="button" class="footer-menu">For Educators</button></li>
+          <li><button type="button" class="footer-menu">LEHZU</button></li>
+          <li><button type="button" class="footer-menu">Events</button></li>
           <li><a href="../membership.html">Membership</a></li>
+          <li><a href="../donate.html">Donate</a></li>
           <li><a href="../contact.html">Contact</a></li>
         </ul>
       </div>
@@ -234,6 +257,8 @@
         <ul>
           <li><a href="mailto:info@adlea.org">info@adlea.org</a></li>
           <li><a href="https://www.linkedin.com/company/adlea-inc/">LinkedIn</a></li>
+          <li><a href="https://www.facebook.com/adleaglobal">Facebook</a></li>
+          <li><a href="https://www.instagram.com/adleaglobal/">Instagram</a></li>
         </ul>
       </div>
     </div>
@@ -241,7 +266,7 @@
       <p><strong>ADLEA is a nonpartisan organization.</strong> We do not represent, endorse, or advance the political agenda of any party, government, or institution. Our work is rooted in something older and more enduring: the wisdom, depth, and continuity carried by Armenian culture and language across generations. We bring that inheritance into conversation with modern pedagogy, neuroscience, and human-centered education to prepare a generation of learners ready for the world ahead. This is the whole of our mandate: nothing more, nothing less.</p>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 ADLEA Inc. All rights reserved.</span>
+      <span>&copy; 2027 ADLEA Inc. All rights reserved.</span>
       <span class="footer-legal"><a href="../privacy-policy.html">Privacy Policy</a><a href="../terms-of-service.html">Terms of Service</a><a href="../data-handling.html">Data Handling</a></span>
       <span>Bridging Languages. Connecting Hearts. Empowering Youth.</span>
     </div>

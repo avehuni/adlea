@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/adlea-icon3-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=6">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About — ADLEA</title>
+<title>Mission and Vision — ADLEA</title>
 <meta name="description" content="ADLEA's vision, mission, core values, and what makes our work different.">
 <meta name="theme-color" content="#4A96D2">
 <meta property="og:type" content="website">
@@ -32,7 +32,7 @@
 
 <header class="site-header">
   <div class="nav-inner">
-    <a href="index.html" class="brand">
+    <a href="index.html" class="brand" aria-label="ADLEA home">
       <span class="brand-mark" aria-hidden="true">
         <img src="assets/adlea-logo.png?v=5" alt="" />
       </span>
@@ -40,165 +40,87 @@
     </a>
     <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:22px;height:22px;"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
     <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html" class="active">About</a></li>
       <li class="has-dropdown">
-        <a href="solutions/index.html">Solutions <span class="caret">&#9662;</span></a>
+        <button type="button" class="nav-top active" aria-expanded="false">About <span class="caret" aria-hidden="true">&#9662;</span></button>
         <ul class="dropdown">
-          <li class="dropdown-group-label">Core Programs</li>
-          <li><a href="solutions/online-resource-platform.html">Online Resource Platform</a></li>
-          <li><a href="solutions/professional-development.html">Professional Growth</a></li>
-          <li><a href="solutions/curriculum-design-innovation.html">Curriculum Design and Innovation</a></li>
-          <li><a href="solutions/assessment-development.html">Assessment Development</a></li>
-          <li><a href="solutions/translation-interpreting.html">Translation and Interpreting</a></li>
-          <li><a href="solutions/advocacy-consulting.html">Advocacy and Consulting</a></li>
-          <li class="dropdown-group-label">Expanding Access</li>
-          <li><a href="solutions/virtual-adli-programs.html">Virtual ADLI Programs</a></li>
-        <li><a href="solutions/parent-education.html">Parent Education</a></li>
-        <li><a href="solutions/professional-exchange.html">Professional Exchange</a></li>
-        <li><a href="solutions/teacher-pathway.html">Teacher Pathway</a></li>
-        <li><a href="solutions/publications-certifications.html">Publications and Certifications</a></li>
-        <li><a href="solutions/conferences-wellness-retreats.html">ADLEA Confluence</a></li>
+          <li><a href="about.html">Mission and Vision</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="partnerships.html">Partners</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </li>
-      <li><a href="team.html">Team</a></li>
-      <li><a href="partnerships.html">Partnerships</a></li>
-      <li><a href="membership.html">Membership</a></li>
-      <li><a href="contact.html">Contact</a></li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-top" aria-expanded="false">For Schools <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="solutions/advocacy-consulting.html">Advocacy and Consulting</a></li>
+          <li><a href="solutions/curriculum-design-innovation.html">Curriculum Design</a></li>
+          <li><a href="solutions/assessment-development.html">Assessment Development</a></li>
+          <li><a href="solutions/parent-education.html">Parent Education</a></li>
+          <li><a href="solutions/translation-interpreting.html">Translation and Interpreting</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-top" aria-expanded="false">For Educators <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="solutions/professional-development.html">Professional Growth</a></li>
+          <li><a href="solutions/teacher-pathway.html">Teacher Pathway</a></li>
+          <li><a href="solutions/professional-exchange.html">Professional Exchange</a></li>
+          <li><a href="solutions/publications-certifications.html">Publications and Certifications</a></li>
+          <li><a href="solutions/youtube-channel.html">ADLEA YouTube Channel</a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-top" aria-expanded="false">LEHZU <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="solutions/online-resource-platform.html">LEHZU<span class="nav-note">Marketplace</span></a></li>
+          <li><a href="solutions/virtual-adli-programs.html">LEHZU Academy<span class="nav-note">Virtual ADLI</span></a></li>
+          <li><a href="solutions/lehzu-master.html">LEHZU Master<span class="nav-note">Assessment Platform</span></a></li>
+        </ul>
+      </li>
+      <li class="has-dropdown">
+        <button type="button" class="nav-top" aria-expanded="false">Events <span class="caret" aria-hidden="true">&#9662;</span></button>
+        <ul class="dropdown">
+          <li><a href="solutions/conferences-wellness-retreats.html">Annual Confluence</a></li>
+          <li><a href="solutions/workshops-webinars.html">Workshops and Webinars</a></li>
+        </ul>
+      </li>
+      <li class="nav-cta"><a href="membership.html" class="nav-btn nav-btn-member">Membership</a></li>
+      <li class="nav-cta"><a href="donate.html" class="nav-btn nav-btn-donate">Donate</a></li>
     </ul>
   </div>
 </header>
 
 <main>
 
-  <section class="page-hero">
+  <section class="page-hero page-top">
+    <div class="page-top-circles top-about" aria-hidden="true"><span></span><span></span><span></span></div>
     <div class="wrap">
-      <h1>About ADLEA</h1>
-      <p>The first organization solely dedicated to Armenian Dual Language educators and communities worldwide.</p>
+      <h1>Mission and Vision</h1>
+      <p>Uplifting Armenian language, identity, and cultural intelligence through dual language education.</p>
     </div>
   </section>
 
-  <section>
+  <section id="vision">
     <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow" style="text-align:center;">Our Vision</span>
-        <h2 class="one-line-heading">The Foundation We Build From</h2>
+      <div class="section-head about-statement">
+        <span class="eyebrow">Our Vision</span>
+        <h2>We envision a world where Armenian dual language educators and learners <span class="ring">thrive.<svg viewBox="0 0 200 80" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M118 74 C60 80 6 66 5 40 C4 14 58 4 106 5 C156 6 196 18 195 42 C194 66 138 77 66 72" stroke="#C94B1A" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span></h2>
       </div>
 
-      <div class="vision-pyramid-wrap">
-        <div class="vision-pyramid-graphic">
-          <svg viewBox="0 0 700 700" role="img" aria-label="Three-tier pyramid: Cultural Roots Global Reach at the base, Inclusive Ecosystem and Collaborative Innovation in the middle, Youth Empowerment at the top">
-            <path d="M 350,60 L 253.3,266.7 L 446.7,266.7 Z" class="pyramid-band pyramid-band-top"/>
-            <path d="M 253.3,266.7 L 446.7,266.7 L 543.3,473.3 L 156.7,473.3 Z" class="pyramid-band pyramid-band-mid"/>
-            <path d="M 156.7,473.3 L 543.3,473.3 L 640,680 L 60,680 Z" class="pyramid-band pyramid-band-bottom"/>
-
-            <!-- Youth Empowerment: person -->
-            <g transform="translate(350,163.3)" class="pyramid-icon">
-              <circle cx="0" cy="-13" r="9" fill="none" stroke="var(--navy)" stroke-width="2"/>
-              <path d="M-17,17 c0,-11.5 7.6,-18.5 17,-18.5 9.4,0 17,7 17,18.5" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"/>
-            </g>
-
-            <!-- Inclusive Ecosystem: globe -->
-            <g transform="translate(350,370)" class="pyramid-icon">
-              <circle cx="0" cy="0" r="22" fill="none" stroke="var(--navy)" stroke-width="2"/>
-              <path d="M-22,0 h44 M0,-22 v44" stroke="var(--navy)" stroke-width="1.6"/>
-              <path d="M-22,0 a22,22 0 0,1 44,0" fill="none" stroke="var(--navy)" stroke-width="1.6"/>
-              <ellipse cx="0" cy="0" rx="9.5" ry="22" fill="none" stroke="var(--navy)" stroke-width="1.6"/>
-            </g>
-
-            <!-- Cultural Roots: bookmark/ribbon -->
-            <g transform="translate(350,576.7)" class="pyramid-icon">
-              <path d="M-13,-22 h26 v44 l-13,-11 -13,11 Z" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linejoin="round"/>
-            </g>
-
-            <line x1="446.7" y1="266.7" x2="700" y2="266.7" class="pyramid-divider"/>
-            <line x1="543.3" y1="473.3" x2="700" y2="473.3" class="pyramid-divider"/>
-          </svg>
-        </div>
-
-        <div class="vision-tier vision-tier-top">
-          <h3>Youth Empowerment</h3>
-          <p class="vision-tier-sub">Inspiring future-ready leaders through meaningful education</p>
-          <p class="vision-tier-desc">We nurture confident, creative, and multilingual young people who are ready to lead with empathy, curiosity, and purpose in an interconnected world.</p>
-        </div>
-
-        <div class="vision-tier vision-tier-mid">
-          <h3>Inclusive Ecosystem &amp; Collaborative Innovation</h3>
-          <p class="vision-tier-sub">Fostering a culture of equity, shared growth, and collective brilliance</p>
-          <p class="vision-tier-desc">ADLEA brings together passionate educators, communities, and institutions to co-create and share ideas, tools, and practices. We cultivate spaces where inclusion, innovation, and cultural knowledge flourish together.</p>
-        </div>
-
-        <div class="vision-tier vision-tier-bottom">
-          <h3>Cultural Roots, Global Reach</h3>
-          <p class="vision-tier-sub">Armenian heritage wisdom as educational bedrock for embracing the world</p>
-          <p class="vision-tier-desc">Our foundation is built on the wisdom and richness of Armenian culture. From these deep roots, we connect across continents to inspire globally-minded, culturally-aware education for all.</p>
-        </div>
-      </div>
-
-      <div class="vision-mobile-list">
-        <div class="vision-mobile-item">
-          <h3>Youth Empowerment</h3>
-          <p class="vision-tier-sub">Inspiring future-ready leaders through meaningful education</p>
-          <p class="vision-tier-desc">We nurture confident, creative, and multilingual young people who are ready to lead with empathy, curiosity, and purpose in an interconnected world.</p>
-        </div>
-        <div class="vision-mobile-item">
-          <h3>Inclusive Ecosystem &amp; Collaborative Innovation</h3>
-          <p class="vision-tier-sub">Fostering a culture of equity, shared growth, and collective brilliance</p>
-          <p class="vision-tier-desc">ADLEA brings together passionate educators, communities, and institutions to co-create and share ideas, tools, and practices. We cultivate spaces where inclusion, innovation, and cultural knowledge flourish together.</p>
-        </div>
-        <div class="vision-mobile-item">
-          <h3>Cultural Roots, Global Reach</h3>
-          <p class="vision-tier-sub">Armenian heritage wisdom as educational bedrock for embracing the world</p>
-          <p class="vision-tier-desc">Our foundation is built on the wisdom and richness of Armenian culture. From these deep roots, we connect across continents to inspire globally-minded, culturally-aware education for all.</p>
-        </div>
-      </div>
+      <div class="vision-three"><div><div class="vision-head"><svg viewBox="-60 -60 120 120" aria-hidden="true"><circle r="60" fill="#BBD9F0"/><g fill="none" stroke="#1B3A6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle r="25"/><ellipse rx="11" ry="25"/><path d="M-25 0 H25"/></g></svg><h3>Cultural Roots, <span style=white-space:nowrap>Global Reach</span></h3></div><p class="vision-tag">Armenian heritage wisdom as educational bedrock for embracing the world</p><p>Our foundation is built on the wisdom and richness of Armenian culture. From these deep roots, we connect across continents to inspire globally-minded, culturally-aware education for all.</p></div><div><div class="vision-head"><svg viewBox="-60 -60 120 120" aria-hidden="true"><circle r="60" fill="#82B7E4"/><g fill="none" stroke="#1B3A6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="-12" cy="-10" r="9"/><circle cx="13" cy="-10" r="9"/><path d="M-28 20 C-28 0 2 0 2 20 M4 7 C12 -2 29 4 29 20"/></g></svg><h3>Inclusive Ecosystem &amp; Collaborative Innovation</h3></div><p class="vision-tag">Fostering a culture of equity, shared growth, and collective brilliance</p><p>ADLEA brings together passionate educators, communities, and institutions to co-create and share ideas, tools, and practices. We cultivate spaces where inclusion, innovation, and cultural knowledge flourish together.</p></div><div><div class="vision-head"><svg viewBox="-60 -60 120 120" aria-hidden="true"><circle r="60" fill="#F0A63A"/><g fill="none" stroke="#1B3A6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cy="-11" r="10"/><path d="M-20 22 C-20 0 20 0 20 22"/></g></svg><h3>Youth Empowerment</h3></div><p class="vision-tag">Inspiring future-ready leaders through meaningful education</p><p>We nurture confident, creative, and multilingual young people who are ready to lead with empathy, curiosity, and purpose in an interconnected world.</p></div></div>
     </div>
   </section>
 
-  <section class="bg-sky-tint">
+  <section id="mission" class="bg-sky-tint">
     <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow" style="text-align:center;">Our Mission</span>
-        <h2 class="one-line-heading">How We Bring the Vision to Life</h2>
+      <div class="section-head about-statement">
+        <span class="eyebrow">Our Mission</span>
+        <h2>We <span class="ring">equip<svg viewBox="0 0 200 80" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M118 74 C60 80 6 66 5 40 C4 14 58 4 106 5 C156 6 196 18 195 42 C194 66 138 77 66 72" stroke="#C94B1A" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span> educators to transform learning from the inside out.</h2>
       </div>
 
-      <div class="mission-circle-wrap">
-        <div class="mission-circle-graphic">
-          <svg viewBox="0 0 400 400" role="img" aria-label="A circle connecting four mission pillars">
-            <circle cx="200" cy="200" r="170" fill="none" stroke="var(--white)" stroke-width="26"/>
-            <circle cx="79.8" cy="79.8" r="30" class="mission-node"/>
-            <circle cx="320.2" cy="79.8" r="30" class="mission-node"/>
-            <circle cx="320.2" cy="320.2" r="30" class="mission-node"/>
-            <circle cx="79.8" cy="320.2" r="30" class="mission-node"/>
-            <text x="79.8" y="79.8" class="mission-node-num">1</text>
-            <text x="320.2" y="79.8" class="mission-node-num">2</text>
-            <text x="320.2" y="320.2" class="mission-node-num">3</text>
-            <text x="79.8" y="320.2" class="mission-node-num">4</text>
-          </svg>
-        </div>
-
-        <div class="mission-item mission-item-1">
-          <h3>Elevate Educators as Changemakers</h3>
-          <p>We invest in people who make transformation possible - the educators. Through dynamic, culturally grounded training, we unlock their full potential as visionary leaders and community builders.</p>
-        </div>
-
-        <div class="mission-item mission-item-2">
-          <h3>Design Curriculum That Honors the Past and Builds the Future</h3>
-          <p>We fuse Armenian cultural wisdom and legacy with forward-thinking pedagogy to create learning that is relevant, identity-affirming, and globally resonant.</p>
-        </div>
-
-        <div class="mission-item mission-item-3">
-          <h3>Transform Learning Through Brain-Based Practices</h3>
-          <p>We embed the science of how young minds grow into every facet of dual language education, creating classrooms where learning is joyful, trauma-informed, and deeply human.</p>
-        </div>
-
-        <div class="mission-item mission-item-4">
-          <h3>Amplify Armenian Voices on the Global Stage</h3>
-          <p>We advocate for the Armenian language worldwide, expanding its reach, relevance, and power in a multilingual, multicultural future.</p>
-        </div>
-      </div>
-
-      <p class="mission-belief">ADLEA believes that when educators are empowered, cultural wisdom is celebrated, and innovation is shared, <strong>we raise a generation that is ready to lead with wisdom, voice, and purpose.</strong></p>
+      <div class="gfx gfx-ripples"><svg viewBox="0 0 480 480" aria-hidden="true"><circle cx="240" cy="240" r="236" fill="#BBD9F0" opacity="1"/><circle cx="240" cy="240" r="182" fill="#5C9FD6" opacity="1"/><circle cx="240" cy="240" r="128" fill="#F0A63A" opacity="1"/><circle cx="240" cy="240" r="74" fill="#C94B1A" opacity="1"/>
+<g font-family="Poppins, sans-serif" font-weight="700" font-size="34" text-anchor="middle"><text x="240" y="252" fill="#fff">1</text><text x="341" y="252" fill="#1B3A6B">2</text><text x="395" y="252" fill="#fff">3</text><text x="449" y="252" fill="#1B3A6B">4</text></g></svg><ol><li><span style="background:#C94B1A;color:#fff">1</span><div><h3>Elevate Educators as Changemakers</h3><p>We invest in people who make transformation possible - the educators. Through dynamic, culturally grounded training, we unlock their full potential as visionary leaders and community builders.</p></div></li><li><span style="background:#F0A63A;color:#1B3A6B">2</span><div><h3>Design Curriculum That Honors the Past and Builds the Future</h3><p>We fuse Armenian cultural wisdom and legacy with forward-thinking pedagogy to create learning that is relevant, identity-affirming, and globally resonant.</p></div></li><li><span style="background:#5C9FD6;color:#fff">3</span><div><h3>Transform Learning Through Brain-Based Practices</h3><p>We embed the science of how young minds grow into every facet of dual language education, creating classrooms where learning is joyful, trauma-informed, and deeply human.</p></div></li><li><span style="background:#BBD9F0;color:#1B3A6B">4</span><div><h3>Amplify Armenian Voices on the Global Stage</h3><p>We advocate for the Armenian language worldwide, expanding its reach, relevance, and power in a multilingual, multicultural future.</p></div></li></ol></div>
+      <p class="mission-belief">ADLEA believes that when educators are equipped, cultural wisdom is celebrated, and innovation is shared, <strong>we raise a generation that is ready to lead with wisdom, voice, and purpose.</strong></p>
     </div>
   </section>
 
@@ -208,121 +130,64 @@
         <span class="eyebrow" style="text-align:center;">Core Values</span>
         <h2>What Grounds Every Program We Build</h2>
       </div>
-      <div class="values-fan-wrap">
-        <svg class="values-fan-svg" viewBox="0 0 1320 580" role="img" aria-label="Five core values arranged in a fan: Holistic Wellbeing, Cultural Wisdom, Linguistic Depth, Neuroplasticity, and Social Competence">
+      <div class="gfx gfx-temple"><svg viewBox="0 0 1040 682" class="gfx-wide" aria-hidden="true"><path d="M520.0 4 L1040 150 V164 H0 V150Z" fill="#1B3A6B"/><rect x="0.0" y="178" width="224" height="404" fill="#E3EFF8"/><rect x="272.0" y="178" width="224" height="404" fill="#E3EFF8"/><rect x="544.0" y="178" width="224" height="404" fill="#E3EFF8"/><rect x="816.0" y="178" width="224" height="404" fill="#E3EFF8"/><rect x="0" y="596" width="1040" height="82" fill="#1B3A6B"/><g transform="translate(112,256) scale(1.15)" fill="none" stroke="#C94B1A" stroke-width="2.608695652173913" stroke-linecap="round" stroke-linejoin="round"><path d="M-26 -8 L0 -24 L26 -8Z M-20 -2 V16 M-7 -2 V16 M7 -2 V16 M20 -2 V16 M-26 22 H26"/></g><text x="112" y="332" font-family="Poppins, sans-serif" font-weight="600" font-size="20" text-anchor="middle" fill="#1B3A6B" >Cultural</text><text x="112" y="359" font-family="Poppins, sans-serif" font-weight="600" font-size="20" text-anchor="middle" fill="#1B3A6B" >Wisdom</text><text x="112" y="409" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >Ancient Armenian</text><text x="112" y="434" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >heritage wisdom in</text><text x="112" y="459" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >modern education</text><g transform="translate(384,256) scale(1.15)" fill="none" stroke="#C94B1A" stroke-width="2.608695652173913" stroke-linecap="round" stroke-linejoin="round"><circle r="25"/><ellipse rx="11" ry="25"/><path d="M-25 0 H25"/></g><text x="384" y="332" font-family="Poppins, sans-serif" font-weight="600" font-size="20" text-anchor="middle" fill="#1B3A6B" >Linguistic</text><text x="384" y="359" font-family="Poppins, sans-serif" font-weight="600" font-size="20" text-anchor="middle" fill="#1B3A6B" >Depth</text><text x="384" y="409" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >Deep literacy and</text><text x="384" y="434" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >content knowledge</text><text x="384" y="459" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >in Armenian and</text><text x="384" y="484" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >partner languages</text><g transform="translate(656,256) scale(1.15)" fill="none" stroke="#C94B1A" stroke-width="2.608695652173913" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -19 C-3 -26 -14 -25 -15 -17 C-23 -17 -26 -8 -21 -3 C-27 2 -24 12 -17 13 C-16 21 -4 23 0 16 Z M0 -19 C3 -26 14 -25 15 -17 C23 -17 26 -8 21 -3 C27 2 24 12 17 13 C16 21 4 23 0 16 M-21 -3 C-17 -5 -13 -4 -11 0 M-15 -17 C-14 -13 -11 -11 -8 -11 M-17 13 C-16 9 -12 7 -8 8 M21 -3 C17 -5 13 -4 11 0 M15 -17 C14 -13 11 -11 8 -11 M17 13 C16 9 12 7 8 8"/></g><text x="656" y="345" font-family="Poppins, sans-serif" font-weight="600" font-size="20" text-anchor="middle" fill="#1B3A6B" >Neuroplasticity</text><text x="656" y="409" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >Dual language</text><text x="656" y="434" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >learning for</text><text x="656" y="459" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >cognitive flexibility</text><g transform="translate(928,256) scale(1.15)" fill="none" stroke="#C94B1A" stroke-width="2.608695652173913" stroke-linecap="round" stroke-linejoin="round"><circle cx="-12" cy="-10" r="9"/><circle cx="13" cy="-10" r="9"/><path d="M-28 20 C-28 0 2 0 2 20 M4 7 C12 -2 29 4 29 20"/></g><text x="928" y="332" font-family="Poppins, sans-serif" font-weight="600" font-size="20" text-anchor="middle" fill="#1B3A6B" >Social</text><text x="928" y="359" font-family="Poppins, sans-serif" font-weight="600" font-size="20" text-anchor="middle" fill="#1B3A6B" >Competence</text><text x="928" y="409" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >Human skills for</text><text x="928" y="434" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >the age of</text><text x="928" y="459" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >exponential change</text><text x="928" y="484" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#1B3A6B" >and AI</text><g transform="translate(404,627) scale(0.55)" fill="none" stroke="#fff" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"><path d="M0 26 C-34 4 -26 -24 -8 -22 C-2 -21 0 -14 0 -12 C0 -14 2 -21 8 -22 C26 -24 34 4 0 26Z"/></g><text x="530" y="633" font-family="Poppins, sans-serif" font-weight="600" font-size="21" text-anchor="middle" fill="#fff" >Holistic Wellbeing</text><text x="520" y="661" font-family="Nunito Sans, sans-serif" font-weight="500" font-size="17" text-anchor="middle" fill="#fff" >Supporting educator and learner holistic wellness</text></svg><svg viewBox="0 0 360 396" class="gfx-small" aria-hidden="true"><path d="M180.0 2 L360 72 V80 H0 V72Z" fill="#1B3A6B"/><rect x="0.0" y="90" width="80" height="244" fill="#E3EFF8"/><rect x="93.0" y="90" width="80" height="244" fill="#E3EFF8"/><rect x="187.0" y="90" width="80" height="244" fill="#E3EFF8"/><rect x="280.0" y="90" width="80" height="244" fill="#E3EFF8"/><rect x="0" y="344" width="360" height="48" fill="#1B3A6B"/><g transform="translate(40,118) scale(0.72)" fill="none" stroke="#C94B1A" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"><path d="M-26 -8 L0 -24 L26 -8Z M-20 -2 V16 M-7 -2 V16 M7 -2 V16 M20 -2 V16 M-26 22 H26"/></g><text transform="translate(46,321) rotate(-90)" font-family="Poppins, sans-serif" font-weight="600" font-size="17.5" fill="#1B3A6B">Cultural Wisdom</text><g transform="translate(133,118) scale(0.72)" fill="none" stroke="#C94B1A" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"><circle r="25"/><ellipse rx="11" ry="25"/><path d="M-25 0 H25"/></g><text transform="translate(139,321) rotate(-90)" font-family="Poppins, sans-serif" font-weight="600" font-size="17.5" fill="#1B3A6B">Linguistic Depth</text><g transform="translate(227,118) scale(0.72)" fill="none" stroke="#C94B1A" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -19 C-3 -26 -14 -25 -15 -17 C-23 -17 -26 -8 -21 -3 C-27 2 -24 12 -17 13 C-16 21 -4 23 0 16 Z M0 -19 C3 -26 14 -25 15 -17 C23 -17 26 -8 21 -3 C27 2 24 12 17 13 C16 21 4 23 0 16 M-21 -3 C-17 -5 -13 -4 -11 0 M-15 -17 C-14 -13 -11 -11 -8 -11 M-17 13 C-16 9 -12 7 -8 8 M21 -3 C17 -5 13 -4 11 0 M15 -17 C14 -13 11 -11 8 -11 M17 13 C16 9 12 7 8 8"/></g><text transform="translate(233,321) rotate(-90)" font-family="Poppins, sans-serif" font-weight="600" font-size="17.5" fill="#1B3A6B">Neuroplasticity</text><g transform="translate(320,118) scale(0.72)" fill="none" stroke="#C94B1A" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"><circle cx="-12" cy="-10" r="9"/><circle cx="13" cy="-10" r="9"/><path d="M-28 20 C-28 0 2 0 2 20 M4 7 C12 -2 29 4 29 20"/></g><text transform="translate(326,321) rotate(-90)" font-family="Poppins, sans-serif" font-weight="600" font-size="17.5" fill="#1B3A6B">Social Competence</text><g transform="translate(82,367) scale(0.5)" fill="none" stroke="#fff" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"><path d="M0 26 C-34 4 -26 -24 -8 -22 C-2 -21 0 -14 0 -12 C0 -14 2 -21 8 -22 C26 -24 34 4 0 26Z"/></g><text x="192" y="374" font-family="Poppins, sans-serif" font-weight="600" font-size="18" text-anchor="middle" fill="#fff" >Holistic Wellbeing</text></svg><img src="assets/adlea-logo-footer.png" alt=""><ul class="gfx-list"><li style="--c:#1B3A6B"><h3>Holistic Wellbeing</h3><p>Supporting educator and learner holistic wellness</p></li><li style="--c:#C94B1A"><h3>Cultural Wisdom</h3><p>Ancient Armenian heritage wisdom in modern education</p></li><li style="--c:#C94B1A"><h3>Linguistic Depth</h3><p>Deep literacy and content knowledge in Armenian and partner languages</p></li><li style="--c:#C94B1A"><h3>Neuroplasticity</h3><p>Dual language learning for cognitive flexibility</p></li><li style="--c:#C94B1A"><h3>Social Competence</h3><p>Human skills for the age of exponential change and AI</p></li></ul></div>
+    </div>
+  </section>
 
-          <path d="M 585.7,498.8 L 383.6,386.8 Q 312.3,446.8 344.0,534.5 L 575.0,538.5 A 85,85 0 0,0 585.7,498.8 Z" class="value-wedge" data-idx="0"/>
-          <path d="M 626.1,462.0 L 534.0,250.2 Q 440.8,254.4 412.7,343.3 L 593.5,487.1 A 85,85 0 0,0 626.1,462.0 Z" class="value-wedge" data-idx="1"/>
-          <path d="M 680.6,457.5 L 736.4,233.4 Q 660.0,180.0 583.6,233.4 L 639.4,457.5 A 85,85 0 0,0 680.6,457.5 Z" class="value-wedge" data-idx="2"/>
-          <path d="M 726.5,487.1 L 907.3,343.3 Q 879.2,254.4 786.0,250.2 L 693.9,462.0 A 85,85 0 0,0 726.5,487.1 Z" class="value-wedge" data-idx="3"/>
-          <path d="M 745.0,538.5 L 976.0,534.5 Q 1007.7,446.8 936.4,386.8 L 734.3,498.8 A 85,85 0 0,0 745.0,538.5 Z" class="value-wedge" data-idx="4"/>
-
-          <!-- Holistic Wellbeing: heart-pulse -->
-          <g transform="translate(448.5,483.3)" class="value-icon-group">
-            <path d="M0,13 c-9,-8.5 -18,-15 -18,-25 0,-7 5.5,-12 12,-12 3.8,0 7.5,1.9 9.5,5 2,-3.1 5.7,-5 9.5,-5 6.5,0 12,5 12,12 0,10 -9,16.5 -18,25 Z" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linejoin="round"/>
-            <path d="M-13.5,-3.5 h6.5 l3.5,-7 4.5,12.5 3.5,-8 h6.5" fill="none" stroke="var(--navy)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-          </g>
-
-          <!-- Cultural Wisdom: column with magnifying glass -->
-          <g transform="translate(526.7,366.3)" class="value-icon-group">
-            <path d="M-17,9 h25 M-15,9 v-12 M-10.5,9 v-12 M-6,9 v-12 M-1.5,9 v-12 M-15,-3 h13.5 M-17,-3 l10.5,-8 10.5,8" fill="none" stroke="var(--navy)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="12" cy="3" r="7.5" fill="none" stroke="var(--navy)" stroke-width="2"/>
-            <line x1="17.3" y1="8.3" x2="23.5" y2="14.5" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"/>
-          </g>
-
-          <!-- Linguistic Depth: globe -->
-          <g transform="translate(660,321)" class="value-icon-group">
-            <circle cx="0" cy="0" r="17" fill="none" stroke="var(--navy)" stroke-width="2"/>
-            <path d="M-17,0 h34 M0,-17 v34" stroke="var(--navy)" stroke-width="1.5"/>
-            <path d="M-17,0 a17,17 0 0,1 34,0" fill="none" stroke="var(--navy)" stroke-width="1.5"/>
-            <ellipse cx="0" cy="0" rx="7.5" ry="17" fill="none" stroke="var(--navy)" stroke-width="1.5"/>
-          </g>
-
-          <!-- Neuroplasticity: brain -->
-          <g transform="translate(793.3,366.3)" class="value-icon-group">
-            <path d="M-14,-2.5 c-3.5,-4.5 -1,-10.5 3.5,-11.5 1,-3.5 5.5,-5.5 9,-3.5 3.5,-2.5 8,0 8,4.5 4.5,0 7,4.5 4.5,8 2.5,2.5 1,7 -2.5,8 0,3.5 -3.5,5.5 -7,4.5 -1,2.5 -4.5,3.5 -7,1 -3.5,2.5 -8,0 -8,-3.5 -3.5,0 -4.5,-4.5 -1,-8 Z" fill="none" stroke="var(--navy)" stroke-width="1.7" stroke-linejoin="round"/>
-            <path d="M0,-14 v19.5 M-7,-8 c2.5,1.2 2.5,4.5 0,5.7 M7,-7 c-2.5,2.2 -2.5,4.5 0,6.7 M-3.5,3.5 c1.2,2.2 3.5,2.2 4.5,0" fill="none" stroke="var(--navy)" stroke-width="1.4" stroke-linecap="round"/>
-          </g>
-
-          <!-- Social Competence: person with plus -->
-          <g transform="translate(871.5,483.3)" class="value-icon-group">
-            <circle cx="-4.5" cy="-10.5" r="6.5" fill="none" stroke="var(--navy)" stroke-width="1.9"/>
-            <path d="M-16.5,13 c0,-8.7 5.3,-14 11.5,-14 6.5,0 11.5,5.3 11.5,14" fill="none" stroke="var(--navy)" stroke-width="1.9" stroke-linecap="round"/>
-            <line x1="15" y1="-4.5" x2="15" y2="7.5" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"/>
-            <line x1="9" y1="1.5" x2="21" y2="1.5" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"/>
-          </g>
-
-          <text x="660.0" y="110" class="value-title" text-anchor="middle">Linguistic Depth</text>
-          <text x="400.0" y="185" class="value-title" text-anchor="middle">Cultural Wisdom</text>
-          <text x="900.0" y="185" class="value-title" text-anchor="middle">Neuroplasticity</text>
-          <text x="195.0" y="375" class="value-title" text-anchor="middle">Holistic Wellbeing</text>
-          <text x="1095.0" y="375" class="value-title" text-anchor="middle">Social Competence</text>
-
-          <text x="660.0" y="135" class="value-caption" text-anchor="middle">
-            <tspan x="660.0" dy="0">Deep literacy and content knowledge in</tspan>
-            <tspan x="660.0" dy="17">Armenian and partner languages</tspan>
-          </text>
-          <text x="400.0" y="210" class="value-caption" text-anchor="middle">
-            <tspan x="400.0" dy="0">Ancient Armenian heritage</tspan>
-            <tspan x="400.0" dy="17">wisdom in modern education</tspan>
-          </text>
-          <text x="900.0" y="210" class="value-caption" text-anchor="middle">
-            <tspan x="900.0" dy="0">Dual language learning</tspan>
-            <tspan x="900.0" dy="17">for cognitive flexibility</tspan>
-          </text>
-          <text x="195.0" y="400" class="value-caption" text-anchor="middle">
-            <tspan x="195.0" dy="0">Supporting educator and</tspan>
-            <tspan x="195.0" dy="17">learner holistic wellness</tspan>
-          </text>
-          <text x="1095.0" y="400" class="value-caption" text-anchor="middle">
-            <tspan x="1095.0" dy="0">Human skills for the AI age</tspan>
-            <tspan x="1095.0" dy="17">of exponential change</tspan>
-          </text>
-
-        </svg>
+  <section class="tight bg-sky-tint" id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow" style="text-align:center;">The Problem</span>
+        <h2>Why ADLEA Exists</h2>
       </div>
-
-      <div class="values-mobile-list">
-        <div class="value-mobile-item">
-          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:22px;height:22px;"><path d="M12 20s-7-4.4-9.5-9A5 5 0 0 1 12 6a5 5 0 0 1 9.5 5c-2.5 4.6-9.5 9-9.5 9Z"/></svg></div>
+      <div class="icon-list">
+        <div class="icon-item">
+          <div class="icon-badge">1</div>
           <div>
-            <h3>Holistic Wellbeing</h3>
-            <p>Supporting educator and learner holistic wellness.</p>
+            <h3>No Centralized Support</h3>
+            <p>Armenian DLI educators work without coordinated resources or a shared network. Each teacher and program builds its own materials and systems from scratch, with no central hub to turn to for consistent, qualified support specific to Armenian dual immersion.</p>
           </div>
         </div>
-        <div class="value-mobile-item">
-          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:22px;height:22px;"><path d="M4 10v10M9 10v10M15 10v10M20 10v10"/><path d="M2 10h20L12 3 2 10Z"/><path d="M2 21h20"/></svg></div>
+        <div class="icon-item">
+          <div class="icon-badge">2</div>
           <div>
-            <h3>Cultural Wisdom</h3>
-            <p>Ancient Armenian heritage wisdom in modern education.</p>
+            <h3>Scarce Instructional Materials</h3>
+            <p>High-quality, standards-based, culturally responsive materials are hard to find. What exists is continuously recreated by individual teachers working in isolation, with no shared platform for exchanging what already works.</p>
           </div>
         </div>
-        <div class="value-mobile-item">
-          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:22px;height:22px;"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.7 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.7-3.5-9s1-6.5 3.5-9Z"/></svg></div>
+        <div class="icon-item">
+          <div class="icon-badge">3</div>
           <div>
-            <h3>Linguistic Depth</h3>
-            <p>Deep literacy and content knowledge in Armenian and partner languages.</p>
+            <h3>Regional Disconnect</h3>
+            <p>Educators across districts, cities, and countries who teach all subjects in Armenian and another language lack ways to collaborate. Programs that could learn from one another instead develop in parallel, repeating the same trial and error.</p>
           </div>
         </div>
-        <div class="value-mobile-item">
-          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:22px;height:22px;"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4V4Z"/><path d="M20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6V4Z"/></svg></div>
+        <div class="icon-item">
+          <div class="icon-badge">4</div>
           <div>
-            <h3>Neuroplasticity</h3>
-            <p>Dual language learning for cognitive flexibility.</p>
+            <h3>Assessment Gaps</h3>
+            <p>No standards-based proficiency measures exist to track learner progress. Without shared benchmarks, teachers have no reliable way to know whether learners are gaining true biliteracy, and districts lack the data to justify continued investment in the model.</p>
           </div>
         </div>
-        <div class="value-mobile-item">
-          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="width:22px;height:22px;"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="8" r="3"/><path d="M2 20c0-3 2.5-5 6-5s6 2 6 5M13 20c0-2.5 1.8-4.3 4.5-4.3s4.5 1.8 4.5 4.3"/></svg></div>
+        <div class="icon-item">
+          <div class="icon-badge">5</div>
           <div>
-            <h3>Social Competence</h3>
-            <p>Human skills for the AI age of exponential change.</p>
+            <h3>Teacher Shortage</h3>
+            <p>Schools and districts struggle to find qualified teachers for the dual immersion model. Educators trained in both the Armenian language and dual immersion pedagogy are rare, and no pipeline currently exists to prepare the next generation to fill this gap as programs grow.</p>
+          </div>
+        </div>
+        <div class="icon-item">
+          <div class="icon-badge">6</div>
+          <div>
+            <h3>Policy &amp; Advocacy Gap</h3>
+            <p>Armenian DLI lacks visibility and support at the policy level. Without coordinated advocacy, programs are left to secure funding and institutional recognition individually, slowing the growth of the model where it is needed most.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="tight bg-sky-tint">
+  <section class="tight">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow" style="text-align:center;">What Makes Us Different</span>
@@ -368,7 +233,7 @@
     </div>
   </section>
 
-  <section class="tight">
+  <section class="tight bg-sky-tint">
     <div class="cta-photo-wrap">
       <div class="cta-photo-side">
         <div class="hero-photo-ring cta-photo-ring">
@@ -400,11 +265,13 @@
       <div>
         <h4>Site</h4>
         <ul>
-          <li><a href="about.html">About</a></li>
-          <li><a href="solutions/index.html">Solutions</a></li>
-          <li><a href="team.html">Team</a></li>
-          <li><a href="partnerships.html">Partnerships</a></li>
+          <li><a href="about.html">Mission and Vision</a></li>
+          <li><button type="button" class="footer-menu">For Schools</button></li>
+          <li><button type="button" class="footer-menu">For Educators</button></li>
+          <li><button type="button" class="footer-menu">LEHZU</button></li>
+          <li><button type="button" class="footer-menu">Events</button></li>
           <li><a href="membership.html">Membership</a></li>
+          <li><a href="donate.html">Donate</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
@@ -413,6 +280,8 @@
         <ul>
           <li><a href="mailto:info@adlea.org">info@adlea.org</a></li>
           <li><a href="https://www.linkedin.com/company/adlea-inc/">LinkedIn</a></li>
+          <li><a href="https://www.facebook.com/adleaglobal">Facebook</a></li>
+          <li><a href="https://www.instagram.com/adleaglobal/">Instagram</a></li>
         </ul>
       </div>
     </div>
@@ -420,7 +289,7 @@
       <p><strong>ADLEA is a nonpartisan organization.</strong> We do not represent, endorse, or advance the political agenda of any party, government, or institution. Our work is rooted in something older and more enduring: the wisdom, depth, and continuity carried by Armenian culture and language across generations. We bring that inheritance into conversation with modern pedagogy, neuroscience, and human-centered education to prepare a generation of learners ready for the world ahead. This is the whole of our mandate: nothing more, nothing less.</p>
     </div>
     <div class="footer-bottom">
-      <span>&copy; 2026 ADLEA Inc. All rights reserved.</span>
+      <span>&copy; 2027 ADLEA Inc. All rights reserved.</span>
       <span class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a><a href="data-handling.html">Data Handling</a></span>
       <span>Bridging Languages. Connecting Hearts. Empowering Youth.</span>
     </div>
