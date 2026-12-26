@@ -1983,3 +1983,16 @@ main :is(.pd-pillar, .tp-step, .assess-delivery-card, .adv-audience-card, .curr-
 /* LEHZU Academy closing cards: one-line text */
 .two-ways .stat-card p { text-wrap: balance; }
 @media (min-width: 1200px) { .two-ways .stat-card, .stat-cards-wide.two-ways .stat-card:first-child { padding-left: 1rem; padding-right: 1rem; } .two-ways .stat-card p { white-space: nowrap; max-width: none; } }
+
+/* Team page: rows of five, unfinished rows centered */
+@media (min-width: 901px) {
+  .team-grid-board { display: flex; flex-wrap: wrap; justify-content: center; }
+  .team-grid-board > .team-card { flex: 0 0 calc((100% - 8.81rem) / 5); }
+  .team-grid-few { display: flex; flex-wrap: wrap; justify-content: center; }
+  .team-grid-few > .team-card { flex: 0 0 250px; }
+}
+@media (min-width: 901px) and (max-width: 1100px) { .team-grid-board > .team-card { flex-basis: calc((100% - 5.61rem) / 5); } }
+@media (min-width: 601px) and (max-width: 900px) {
+  .team-grid-few { grid-template-columns: repeat(2, 1fr); }
+  .team-grid-few > .team-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
