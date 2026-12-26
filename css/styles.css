@@ -1913,8 +1913,8 @@ section h2, .section-head p, section h2 + p { text-wrap: balance; }
 .give-card .eyebrow { margin-bottom: 0.6rem; }
 .give-card h3 { margin-bottom: 0.5rem; }
 .give-card .give-amount { font-family: var(--font-display); font-weight: 800; font-size: 2.1rem; line-height: 1.1; color: var(--ember); margin: 0 0 1rem; }
-.give-card p { max-width: 400px; }
-.give-card p:last-child { margin-bottom: 0; }
+.give-card p { max-width: 400px; margin-bottom: 1.6rem; }
+.give-card .btn { margin-top: auto; }
 .cta-band p.give-note { margin: 1.4rem auto 0; font-size: 0.9rem; }
 .two-ways .stat-card, .stat-cards-wide.two-ways .stat-card:first-child { padding: 2.2rem 2rem; }
 .two-ways .stat-card p { margin-bottom: 1.4rem; }
