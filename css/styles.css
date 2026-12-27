@@ -1950,6 +1950,8 @@ section h2, .section-head p, section h2 + p { text-wrap: balance; }
 .apply-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.4rem; }
 @media (max-width: 700px) { .apply-row { grid-template-columns: 1fr; } .apply-form { padding: 1.6rem 1.2rem; } }
 .apply-form .req { color: var(--ember); }
+.apply-form button[type="submit"] { margin-top: 0.6rem; }
+.apply-form button[type="submit"] + .form-note { margin-top: 1.4rem; margin-bottom: 0; }
 .apply-form input[type="file"] { padding: 0.6rem 0; border: none; background: none; }
 .apply-form .field-hint { display: block; font-size: 0.85rem; color: #6B7A90; margin-top: 0.2rem; }
 .apply-honey { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
