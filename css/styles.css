@@ -1927,7 +1927,9 @@ section h2, .section-head p, section h2 + p { text-wrap: balance; }
 .job-meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.6rem; margin: 1.4rem 0 1.6rem; font-weight: 600; color: var(--navy); }
 .job-head { display: flex; flex-direction: column; align-items: flex-start; gap: 1.6rem; margin-top: 0.6rem; }
 .job-head-text { width: 100%; }
-@media (min-width: 1024px) { .job-head { flex-direction: row; align-items: center; gap: 4rem; } .job-head-text { width: auto; } }
+@media (min-width: 1024px) { .job-head { flex-direction: row; align-items: center; justify-content: space-between; gap: 4rem; } .job-head-text { width: auto; } }
+.job-top h1, .job-top p { max-width: none !important; }
+@media (max-width: 700px) { .page-top.job-top { padding: 3.2rem 0 3.4rem; } }
 .page-top p.job-meta { display: flex; align-items: center; gap: 0.45rem; margin: 1.1rem 0 0; font-size: 1.1rem; line-height: 1.4; }
 .job-meta svg { width: 20px; height: 20px; flex: none; fill: none; stroke: var(--sky); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .job-meta .sr-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
