@@ -1924,6 +1924,29 @@ section h2, .section-head p, section h2 + p { text-wrap: balance; }
 .open-role-actions { margin-top: auto; display: flex; flex-direction: column; align-items: center; gap: 0.9rem; }
 .open-role-more { font-family: var(--font-display); font-weight: 700; font-size: 0.9rem; color: var(--sky); text-decoration: none; }
 .open-role-more:hover { text-decoration: underline; }
+.job-meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.6rem; margin: 1.4rem 0 1.6rem; font-weight: 600; color: var(--navy); }
+.tbd { display: inline-block; padding: 0.05rem 0.5rem; border-radius: 6px; background: #FFF1C9; color: #8A5A00; font-weight: 700; font-size: 0.92em; }
+.job-post { max-width: 820px; }
+.job-post h2 { margin: 2.6rem 0 1rem; }
+.job-post > h2:first-child { margin-top: 0; }
+.job-post h3 { font-size: 1.15rem; margin: 1.8rem 0 0.6rem; }
+.job-post ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+.job-post li { margin-bottom: 0.45rem; line-height: 1.65; }
+.job-post .job-note { font-size: 0.95rem; font-style: italic; }
+.job-post p { margin: 0 0 1rem; }
+.job-post p a { color: var(--sky); font-weight: 700; text-decoration: none; }
+.job-post p a:hover { text-decoration: underline; }
+.apply-form .form-note a, .job-eeo a { font-weight: 400; color: var(--ember); text-decoration: underline; }
+.apply-form { background: #fff; border-radius: 14px; padding: 2.2rem 2rem; margin-top: 1.4rem; }
+.apply-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.4rem; }
+@media (max-width: 700px) { .apply-row { grid-template-columns: 1fr; } .apply-form { padding: 1.6rem 1.2rem; } }
+.apply-form .req { color: var(--ember); }
+.apply-form input[type="file"] { padding: 0.6rem 0; border: none; background: none; }
+.apply-form .field-hint { display: block; font-size: 0.85rem; color: #6B7A90; margin-top: 0.2rem; }
+.apply-honey { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+#apply-status:empty { display: none; }
+.job-eeo { margin-top: 2.4rem; font-size: 0.92rem; }
+.job-eeo h3 { margin-top: 0; }
 .cta-band p.give-note { margin: 1.4rem auto 0; font-size: 0.9rem; }
 .two-ways .stat-card, .stat-cards-wide.two-ways .stat-card:first-child { padding: 2.2rem 2rem; }
 .two-ways .stat-card p { margin-bottom: 1.4rem; }

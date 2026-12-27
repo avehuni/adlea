@@ -133,3 +133,15 @@ document.addEventListener('DOMContentLoaded', () => {
       });
   });
 });
+
+/* Job application: show a thank-you note after FormSubmit redirects back */
+document.addEventListener('DOMContentLoaded', () => {
+  const form = document.querySelector('#apply-form');
+  if (!form) return;
+  if (new URLSearchParams(location.search).get('applied') === '1') {
+    const note = document.querySelector('#apply-status');
+    note.className = 'form-note form-status-success';
+    note.textContent = 'Thank you! Your application has been sent. We will be in touch.';
+    form.hidden = true;
+  }
+});
