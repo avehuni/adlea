@@ -1760,6 +1760,7 @@ a.hero-kicker:hover { text-decoration: underline; }
 
 /* Join the Movement */
 .join-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.8rem; }
+.join-grid.join-grid-2 { grid-template-columns: repeat(2, 1fr); max-width: 820px; margin: 0 auto; }
 .join-card { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 3rem 1.8rem 2.2rem; border-radius: 12px; background: #1B3A6B; color: #fff; transition: transform 0.2s, box-shadow 0.2s; }
 .join-card.join-give { background: #C94A18; }
 .join-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(27,58,107,0.22); color: #fff; }
@@ -1767,7 +1768,7 @@ a.hero-kicker:hover { text-decoration: underline; }
 .join-card h2 { color: #fff; font-size: 1.55rem; margin-bottom: 0.7rem; }
 .join-card p { color: #fff; margin: 0 0 1.4rem; }
 .join-go { margin-top: auto; font-size: 1.6rem; line-height: 1; }
-@media (max-width: 850px) { .join-grid { grid-template-columns: 1fr; max-width: 460px; margin: 0 auto; } }
+@media (max-width: 850px) { .join-grid, .join-grid.join-grid-2 { grid-template-columns: 1fr; max-width: 460px; margin: 0 auto; } }
 
 /* ADLEA App on the Membership page */
 .app-panel{background:#EAF2F9;border-radius:18px;display:grid;grid-template-columns:1fr 1fr;align-items:center;overflow:hidden;padding:0 3.5rem}
